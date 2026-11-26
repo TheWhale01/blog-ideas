@@ -1,7 +1,7 @@
 ---
 title: Pontos Wi-Fi dropouts
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-11-19
 type: todo
 tags: [erebos, nixos, todo, improvement, networking]
 sources: ["owner request 2026-11-16"]
@@ -23,6 +23,7 @@ sometimes drops the connection to the Wi-Fi network it is currently connected to
 - Pontos is the owner's personal daily-driver laptop, not a server host.
 - Symptom: intermittent loss of the active Wi-Fi link (adapter / driver / supplicant level).
 - Wi-Fi adapter (from `lspci` on pontos): MEDIATEK Corp. MT7925 (RZ717) Wi-Fi 7 160MHz, kernel driver in use: mt7925e.
+- 2026-11-19: owner discovered that restarting `wpa_supplicant.service` resolves the Wi-Fi dropouts — candidate workaround.
 
 ## Research — known issues (MT7925 / RZ717, from web 2026-11-16)
 

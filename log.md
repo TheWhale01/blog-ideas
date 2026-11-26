@@ -66,3 +66,5 @@
 - Bumped index `updated` date to 2026-11-19.
 
 ## [2026-11-19] delete | ideas/github-pr-governance — removed: governance now lives in erebos repo AGENTS.md (PR #9 merged; wiki idea superseded)
+
+## [2026-11-19] update | todo/pontos-wifi-drop — owner discovered restarting wpa_supplicant.service resolves Wi-Fi dropouts (candidate workaround)
