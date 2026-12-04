@@ -10,7 +10,7 @@ tags: [meta, index]
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-|> Last updated: 2026-11-19 | Total pages: 35
+|> Last updated: 2026-11-26 | Total pages: 36
 |> Count = content .md pages (incl. nested hub indexes); root `index.md`/`log.md`/`AGENTS.md` and
 > `.yml` attachments excluded. Re-verify with a filesystem walk when in doubt — this number has
 > drifted twice (audited 2026-11-10).
@@ -75,6 +75,9 @@ LFM3-1.7B (Q6_K) is **up and running** on an **Intel Arc A380 GPU** in the Erebo
 - [[docs/strategos/index]] – Pi 3B+ on Erebos' LAN: soft AP (create_ap), hardened key-only SSH, future keyring + backup receiver; 25.11-stable flake sharing nixos-modules
 - [[docs/strategos/services]] – file-by-file docs of sys/ incl. the plaintext-AP-passphrase warning
 - [[docs/strategos/reference]] – options table, access matrix, security notes, planned roles
+
+### Pontos (Framework 13 Laptop)
+- [[docs/pontos/quickconf]] – Modular Quickshell + QML status bar (Waybar/wlogout replacement), Catppuccin Mocha, Hyprland on Fedora 41
 
 ---
 

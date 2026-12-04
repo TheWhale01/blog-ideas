@@ -68,3 +68,14 @@
 ## [2026-11-19] delete | ideas/github-pr-governance — removed: governance now lives in erebos repo AGENTS.md (PR #9 merged; wiki idea superseded)
 
 ## [2026-11-19] update | todo/pontos-wifi-drop — owner discovered restarting wpa_supplicant.service resolves Wi-Fi dropouts (candidate workaround)
+
+## [2026-11-26] create | docs/pontos/quickconf — detailed documentation for quickconf Quickshell status bar on pontos
+- Ingested quickconf repository (github:TheWhale01/quickconf) and blog idea page (quickshell-notification-client) as raw sources
+- Created comprehensive entity page `docs/pontos/quickconf.md` covering architecture, all 16 components, configuration files, deployment, troubleshooting, and roadmap
+- Added new "Pontos (Framework 13 Laptop)" section to Documentation in index.md
+- Bumped index.md total pages to 36 and updated date to 2026-11-26
+- Files created: docs/pontos/quickconf.md; updated: index.md
+
+## [2026-11-26] create | quickconf README — new repository README from scratch
+- Wrote complete replacement README.md for github:TheWhale01/quickconf with feature tables, project structure, installation (Nix/local/systemd), configuration guide, requirements, troubleshooting, roadmap, and external references
+- Saved as quickconf-readme.md for owner to copy to repository
