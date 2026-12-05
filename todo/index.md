@@ -1,7 +1,7 @@
 ---
 title: Erebos Server TODO — Index
 created: 2026-10-22
-updated: 2026-11-16
+updated: 2026-11-26
 type: todo
 tags: [erebos, todo, improvement, meta]
 sources: []
@@ -28,6 +28,7 @@ sources: []
 
 - [[todo/fail2ban-tuning]] — New (2026-11-10) · aggressive-mode decision + ignoreIP preconditions, first web jail prototype, port-22-removal review
 - [[todo/pontos-wifi-drop]] — Not started · Wi-Fi card on pontos (Framework 13 / AMD Ryzen AI 9 HX 370 / Fedora 45) occasionally drops the current Wi-Fi connection
+- [[todo/gh-token-hermes-environment]] — Not started · GH_TOKEN in systemd service but not in interactive sessions; blocks `gh` CLI for PR creation
 
 ## Low
 - [[todo/issues-room-readonly]] — Not started · issues room → send-messages level 50, @erebot PL 50; ⚠️ v12 creators can't be demoted — decide (a) creator exception vs (b) bot-created room

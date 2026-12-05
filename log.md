@@ -79,3 +79,10 @@
 ## [2026-11-26] create | quickconf README — new repository README from scratch
 - Wrote complete replacement README.md for github:TheWhale01/quickconf with feature tables, project structure, installation (Nix/local/systemd), configuration guide, requirements, troubleshooting, roadmap, and external references
 - Saved as quickconf-readme.md for owner to copy to repository
+
+## [2026-11-26] create | todo/gh-token-hermes-environment — GH_TOKEN not propagating from systemd service to interactive sessions
+- Filed new todo page documenting the issue: GH_TOKEN set in Hermes systemd service Environment= but unavailable in interactive shells and tool invocations
+- Blocks `gh` CLI usage for PR creation (quickconf PR feat/comprehensive-readme already pushed, needs PR creation)
+- Added to todo/index.md under Medium priority
+- Bumped todo/index.md updated date to 2026-11-26
+- Bumped index.md total pages to 38
