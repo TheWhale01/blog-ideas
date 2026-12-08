@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 created: 2026-10-15
-updated: 2026-11-19
+updated: 2026-11-26
 type: index
 tags: [meta, index]
 ---

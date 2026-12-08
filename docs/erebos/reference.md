@@ -2,7 +2,7 @@
 title: Reference
 type: reference
 created: 2026-10-15
-updated: 2026-11-07
+updated: 2026-11-26
 tags: [nixos, erebos, reference, flake, outputs]
 sources: []
 ---
@@ -22,9 +22,9 @@ sources: []
 
 | Input | Purpose |
 |---|---|
-| `nixpkgs` | `github:nixos/nixpkgs/release-26.05` (stable release channel) |
+| `nixpkgs` | `github:nixos/nixpkgs/release-26.11` (stable release channel) |
 | `nixpkgs-unstable` | `github:nixos/nixpkgs/nixos-unstable` |
-| `home-manager` | `github:nix-community/home-manager/release-26.05` |
+| `home-manager` | `github:nix-community/home-manager/release-26.11` |
 | `agenix` | `github:ryantm/agenix` (secret decryption) |
 | `disko` | `github:nix-community/disko/master` (disk layout) |
 | `blog-builder` | `github:TheWhale01/blog-builder` (blog pipeline) |

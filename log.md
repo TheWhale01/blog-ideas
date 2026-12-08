@@ -86,3 +86,9 @@
 - Added to todo/index.md under Medium priority
 - Bumped todo/index.md updated date to 2026-11-26
 - Bumped index.md total pages to 38
+
+## [2026-11-26] update | erebos NixOS 26.11 upgrade — flake inputs updated to release-26.11
+- Updated `docs/erebos/reference.md`: nixpkgs stable channel `release-26.05` → `release-26.11`, home-manager `release-26.05` → `release-26.11`
+- Bumped `updated` date on `docs/erebos/reference.md` to 2026-11-26
+- Bumped `updated` date on `index.md` to 2026-11-26
+- Historical references in `queries/security-audit.md` and `docs/erebos/reference.md` line 92 ("since 26.05") preserved as historical fact
