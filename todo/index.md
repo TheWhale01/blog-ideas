@@ -27,8 +27,7 @@ sources: []
 - [[todo/authentik-policy-revalidation]] — Not started · force username/password re-validation at login when policies change (username: fully feasible; password: force-rotation only — hashes can't be re-checked)
 - [[todo/scheduled-security-audit]] — Not started · weekly Hermes cron job that re-inventories versions, cross-checks advisories, and refreshes [[queries/security-audit]]
 
-- [[todo/fail2ban-tuning]] — New (2026-11-10) · aggressive-mode decision + ignoreIP preconditions, first web jail prototype, port-22-removal review
-- [[todo/pontos-wifi-drop]] — Not started · Wi-Fi card on pontos (Framework 13 / AMD Ryzen AI 9 HX 370 / Fedora 45) occasionally drops the current Wi-Fi connection
+- [[todo/fail2ban-tuning]] — New (2026-11-10) · aggressive-mode decision + ignoreIP preconditions, first web jail prototype, post-port-22-removal review
 - [[todo/gh-token-hermes-environment]] — Not started · GH_TOKEN in systemd service but not in interactive sessions; blocks `gh` CLI for PR creation
 
 ## Low

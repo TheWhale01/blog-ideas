@@ -132,3 +132,9 @@
 - Created todo page with diagnostic steps, potential fixes, and upstream issue references
 - Added to todo/index.md under High priority; bumped index.md total pages to 37
 - Bumped todo/index.md and index.md updated dates to 2026-12-08
+
+## [2026-12-08] delete | todo/pontos-wifi-drop — Wi-Fi dropout resolved
+- Owner discovered restarting `wpa_supplicant.service` resolves the issue (workaround noted 2026-11-19)
+- Issue no longer needs tracking; deleted `todo/pontos-wifi-drop.md`
+- Removed entry from `todo/index.md` and `index.md`
+- Total pages: 37 → 36

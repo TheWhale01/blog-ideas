@@ -361,7 +361,6 @@ hyprctl activewindow
 
 - [[docs/erebos/services/hermes-dashboard]] — Similar Quickshell-based dashboard on Erebos (reference)
 - [[ideas/chezmoi-pontos]] — Dotfiles management for pontos (notification daemon config would live here)
-- [[todo/pontos-wifi-drop]] — Wi-Fi stability issue on pontos (Network widget UX relevance)
 
 ---
 
