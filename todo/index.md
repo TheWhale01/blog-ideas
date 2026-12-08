@@ -1,7 +1,7 @@
 ---
 title: Erebos Server TODO — Index
 created: 2026-10-22
-updated: 2026-11-26
+updated: 2026-12-08
 type: todo
 tags: [erebos, todo, improvement, meta]
 sources: []
@@ -20,6 +20,7 @@ sources: []
 
 ## High
 - [[todo/age-keys-to-strategos]] — Not started · agenix identity keys have NO offline copy today; passphrase-archive onto strategos + round-trip drill
+- [[todo/slskd-port-forwarding-issue]] — Not started · slskd own-user search times out (GetUserInfoInternalAsync 5000ms); port forwarding via ProtonVPN/gluetun not working; uploads work but browsing own user fails
 
 ## Medium
 - [[todo/terraform-workflow]] — Partial · remote state + locking, CI drift-check plan, `nix run .#plan`

@@ -123,3 +123,12 @@
 - Updated `index.md`: removed idea from Ideas section; total pages 37 → 36
 - Updated `todo/gh-token-hermes-environment.md`: removed reference to deleted idea page
 - Bumped `updated` dates on touched pages
+
+## [2026-12-08] create | todo/slskd-port-forwarding-issue — slskd own-user search timeout
+- User reported: searching own username in slskd web UI fails with `GetUserInfoInternalAsync` timeout (5000ms)
+- Researched upstream: slskd issue #365 — exact same error; root cause = port forwarding not working
+- Soulseek requires round-trip through public IP for own-user browse; uploads work via relay but direct connect fails
+- Current setup: ProtonVPN via gluetun-slskd with PORT_FORWARD_ONLY=on + native port forwarding integration
+- Created todo page with diagnostic steps, potential fixes, and upstream issue references
+- Added to todo/index.md under High priority; bumped index.md total pages to 37
+- Bumped todo/index.md and index.md updated dates to 2026-12-08

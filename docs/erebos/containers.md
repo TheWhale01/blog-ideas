@@ -90,6 +90,8 @@ slskd is now a **Podman container** (was a systemd service until 2026-10-22) sha
 
 Traefik route: `slskd.thewhale.fr` → host port `5030` → slskd web UI, now protected by **Authentik forwardAuth** (`slskd-auth` middleware; `/outpost.goauthentik.io/` → `authentik-proxy`). `NO_AUTH` is safe because auth is enforced at the edge.
 
+Open issue: [[todo/slskd-port-forwarding-issue]] — own-user search times out (port forwarding not working via ProtonVPN/gluetun).
+
 ### `sys/containers/lidarr.nix`
 
 | Container | Image | Ports | Notes |
