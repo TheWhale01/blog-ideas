@@ -73,3 +73,10 @@ smart.nix not pushed; applied state has smartd running but **prometheus-smartctl
 - [ ] Reseat SATA cables sdd + sde while case open (both show link errors, not media errors).
 - [ ] After 00:43: paste `smartctl -l selftest /dev/sdb` tail → update deltas.
 - [ ] Push `smart.nix` + `config.nix` rules additions — production running SMART config only in working tree.
+
+## Related
+
+- [[ideas/drive-health-monthly-newsletter]] – the original idea page
+- [[docs/erebos/architecture]] – hardware layout and disk pool details
+- [[docs/erebos/monitoring]] – Prometheus/Loki/Alloy monitoring stack
+- [[todo/backups]] – borg backup plan for drive data

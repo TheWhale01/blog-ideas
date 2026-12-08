@@ -189,3 +189,11 @@ prefer the restore path; treat this as a warning sign — no backup system exist
 - SSH: only `hades` can log in; password auth is disabled.
 - The firewall allows only TCP 80 and 443; trusted interfaces are `podman0` and `wt0`.
 - ~~Auto-upgrade is enabled~~ — `system.autoUpgrade` was **removed** (commit `6ef7e41`, 2026-11-04): updates are applied manually via `nix flake update` + `nix run .#apply`.
+
+## Related
+
+- [[docs/erebos/index]] – main Erebos overview
+- [[docs/erebos/architecture]] – system architecture and data flow
+- [[docs/erebos/services]] – service overview
+- [[docs/erebos/reference]] – flake outputs and key files
+- [[docs/erebos/secrets]] – secrets management

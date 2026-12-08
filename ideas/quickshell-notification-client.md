@@ -65,6 +65,7 @@ completion will guide you).
 
 ## Related
 
+- [[docs/pontos/quickconf]] — quickconf entity documentation (components, config, deployment)
 - [[ideas/chezmoi-pontos]] — same machine; notification daemon config would also live in the dotfiles repo
 - [[index]] — this vault
 

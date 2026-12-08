@@ -98,7 +98,7 @@ Secrets note: `age.secrets.hermes` is `hermes:users` mode `0440` (shared by the 
 and scoped it correctly: `systemd.services.hermes-agent.environment.WIKI_PATH =
 "/var/lib/hermes/workspace/blog-ideas"`. Verified live in the gateway process environment
 (2026-10-26). This closed the `todo/wiki-path` item — deleted per the todo lifecycle; the remaining
-vault question was decided the same day: **the source of truth is the `$WIKI_PATH` checkout** (see [[HERMES]]).
+vault question was decided the same day: **the source of truth is the `$WIKI_PATH` checkout** (see [[AGENTS]]).
 
 ## Operational notes
 
@@ -114,3 +114,4 @@ vault question was decided the same day: **the source of truth is the `$WIKI_PAT
 - [[docs/erebos/terraform]] — IaC module list (now incl. `hermes.nix`)
 - [[docs/erebos/secrets]] — `hermes.age` ownership update
 - [[docs/erebos/secrets]] — secrets incl. this Basic-auth pair; rotation policy dropped 2026-11-07 (mostly static SSO client_secrets)
+- [[todo/gh-token-hermes-environment]] — GH_TOKEN propagation issue blocking `gh` CLI

@@ -38,6 +38,7 @@ This directory is the **official documentation** of the [`TheWhale01/erebos`](ht
   - [Encrypted Secrets (agenix)](#encrypted-secrets-agenix)
   - [Disk Layout (disko)](#disk-layout-disko)
   - [Terraform / OpenTofu (terranix)](#terraform--opentofu-terranix)
+  - [Reference (flake outputs, inputs, options)](#reference)
 - [Services Overview](#services-overview)
 - [Containers Overview](#containers-overview)
 - [Monitoring Stack](#monitoring-stack)
@@ -189,6 +190,10 @@ The `apps.<system>.{apply,apply-stage}` flake apps:
 nix run .#apply          # prod
 nix run .#apply-stage    # stage
 ```
+
+### Reference
+
+See [[docs/erebos/reference]] for flake outputs, inputs, key configuration files, Traefik routing, and NixOS options.
 
 ---
 
@@ -343,6 +348,8 @@ sudo podman pull $(sudo podman images --format "{{.Repository}}:{{.Tag}}")
 ## Roadmap / TODOs
 
 For the most up-to-date task list, see [[todo/index]].
+
+- **Remote Gaming Server** — Sunlight + Moonlight on Erebos (Intel Arc A380, dummy HDMI); see [[ideas/remote-gaming-server]]
 
 Historical notes (from `Erebos.md` in the vault):
 - **Monitoring** — Grafana + Prometheus deployed, but no alerting running and a poor log analyzer. Proper alerting (Grafana Alert / or similar) needs configuring.

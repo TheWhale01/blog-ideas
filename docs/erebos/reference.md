@@ -130,3 +130,11 @@ For the full table, see `sys/secrets.nix`. Quick map:
 | `traefik` | `secrets/shared/traefik.age` | traefik:traefik | 0440 |
 
 > ⚠️ `.age` files are **age-encrypted**; never store plaintext secrets in this repo.
+
+## Related
+
+- [[docs/erebos/index]] – main Erebos overview
+- [[docs/erebos/architecture]] – system architecture and data flow
+- [[docs/erebos/secrets]] – secrets layout and usage patterns
+- [[docs/erebos/terraform]] – terranix/OpenTofu workflow
+- [[docs/erebos/services]] – service overview table

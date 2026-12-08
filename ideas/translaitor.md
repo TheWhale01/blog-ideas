@@ -27,5 +27,6 @@ For now it's in its early stages but I can translate entire books without being 
 
 ## Related
 
+- [[ideas/deezify]] – sibling SvelteKit project; shares the "rebuild and document from scratch" pattern
 - [[docs/erebos/services]] – llama.cpp runtime on Erebos (replaced Ollama 2026-11-04, currently stopped by owner); translategemma hosting must migrate to a GGUF under llama.cpp
 - [[docs/erebos/index]] – deployment target for the service once its local-LLM runtime is back

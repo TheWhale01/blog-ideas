@@ -61,8 +61,8 @@ sha256: <hex digest of the raw content below the frontmatter>
 ```
 
 ## Tag Taxonomy
-- **Categories:** blog, creativity, IT, AI, development, homelab, nixos, infrastructure, networking, security, automation, documentation
-- **Content Types:** idea, project, tutorial, guide, reference, comparison, analysis, notes, draft
+- **Categories:** blog, creativity, IT, AI, development, homelab, nixos, infrastructure, networking, security, automation, documentation, erebos, strategos, matrix, containers, podman, terraform, monitoring, secrets, age, agenix, flake, opentofu
+- **Content Types:** idea, project, tutorial, guide, reference, comparison, analysis, notes, draft, loki, alloy, auditd, detection, hardware, smart, newsletter, fail2ban, borg, permissions, outputs, sveltejs, spotify, deezer, music, sharing, book, french, web, english
 - **Status:** active, stalled, completed, archived, experimental
 - **Work:** todo, improvement, fix, housekeeping
 - **Meta:** meta, schema, index, log

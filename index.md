@@ -10,7 +10,7 @@ tags: [meta, index]
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-|> Last updated: 2026-11-26 | Total pages: 38
+|> Last updated: 2026-11-26 | Total pages: 37
 |> Count = content .md pages (incl. nested hub indexes); root `index.md`/`log.md`/`AGENTS.md` and
 > `.yml` attachments excluded. Re-verify with a filesystem walk when in doubt — this number has
 > drifted twice (audited 2026-11-10).
@@ -40,6 +40,8 @@ tags: [meta, index]
 - [[todo/authentik-policy-revalidation]] – Medium · username re-check at login (feasible) + forced password rotation on policy change (retroactive check impossible — hashes)
 - [[todo/scheduled-security-audit]] – Medium · weekly Hermes cron job re-auditing Erebos and updating [[queries/security-audit]]
 - [[todo/fail2ban-tuning]] – Medium · aggressive-mode upgrade (needs home-IPv6/wt0 ignoreIP first), first web jail, post-port-22-removal review
+- [[todo/pontos-wifi-drop]] – Not started · Wi-Fi card on pontos (Framework 13 / AMD Ryzen AI 9 HX 370 / Fedora 45) occasionally drops the current Wi-Fi connection
+- [[todo/gh-token-hermes-environment]] – Not started · GH_TOKEN in systemd service but not in interactive sessions; blocks `gh` CLI for PR creation
 
 ## Queries
 

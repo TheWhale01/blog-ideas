@@ -9,7 +9,7 @@ sources: []
 
 # Remote Gaming Server
 
-Self-host a cloud gaming service on the Erebos host ([[docs/erebos/index|Erebos]]) so
+Self-host a cloud gaming service on the Erebos host ([[docs/erebos/index]]) so
 games can be streamed to Moonlight clients over the LAN — from a headless server with
 no physical display.
 

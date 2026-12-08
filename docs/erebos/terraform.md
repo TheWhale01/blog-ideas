@@ -66,3 +66,11 @@ nix run .#apply-stage    # stage
 ## Relationship with NixOS
 
 The Terraform layer is **complementary** to the NixOS config, not a replacement. The NixOS modules define runtime services and containers; terranix/OpenTofu handles the API-level resources (identity apps, groups, policies) that the NixOS config references. This keeps the infrastructure layer versioned and reviewable in Git, while the system config stays pure Nix.
+
+## Related
+
+- [[docs/erebos/index]] – main Erebos overview
+- [[docs/erebos/reference]] – flake outputs and inputs
+- [[docs/erebos/services]] – services that use Terraform resources
+- [[docs/erebos/architecture]] – system architecture
+- [[todo/terraform-workflow]] – open tasks: remote state, locking, CI drift-check

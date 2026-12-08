@@ -121,6 +121,7 @@ bind (2026-11-10) — and Jellyfin (`:8096`) `network.bindAddrs = [ "::1" ]`.
 - [[docs/erebos/secrets]] — credential blast radius if P1 items are exploited
 - [[todo/monitoring-alerting]] — silencing risk from unauthenticated Alertmanager
 - [[docs/erebos/index]] — the stack audited
+- [[ideas/cve-now-mcp]] — CVE lookup MCP server to automate step 3
 
 ## Audit log
 

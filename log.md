@@ -92,3 +92,22 @@
 - Bumped `updated` date on `docs/erebos/reference.md` to 2026-11-26
 - Bumped `updated` date on `index.md` to 2026-11-26
 - Historical references in `queries/security-audit.md` and `docs/erebos/reference.md` line 92 ("since 26.05") preserved as historical fact
+
+## [2026-11-26] lint | wiki health check — all critical checks pass
+- Fixed 4 broken wikilinks (HERMES → AGENTS references in hermes-dashboard.md, todo/index.md ×2, remote-gaming-server.md pipe format)
+- Removed artifact file `quickconf-readme.md` (no frontmatter, not a wiki page)
+- Added 8 missing cross-references to resolve orphans and low-inbound pages:
+  - `docs/erebos/reference.md` now linked from `docs/erebos/index.md`
+  - `ideas/deezify.md` linked from `docs/erebos/services.md` (slskd section) and `ideas/translaitor.md`
+  - `ideas/remote-gaming-server.md` linked from `docs/erebos/index.md` (Roadmap) and `docs/erebos/architecture.md`
+  - `queries/drive-health.md` linked from `queries/security-audit.md` and `docs/erebos/monitoring.md`
+  - `todo/terraform-workflow.md` linked from `docs/erebos/terraform.md`
+  - `todo/authentik-policy-revalidation.md` linked from `docs/erebos/services.md`
+  - `todo/gh-token-hermes-environment.md` linked from `docs/erebos/services/hermes-dashboard.md`
+  - `ideas/cve-now-mcp.md` linked from `queries/security-audit.md`
+- Added missing todo entry `todo/gh-token-hermes-environment.md` to `index.md`
+- Updated tag taxonomy in `AGENTS.md` with 29 new tags (erebos, strategos, matrix, containers, podman, terraform, monitoring, secrets, age, agenix, flake, opentofu, loki, alloy, auditd, detection, hardware, smart, newsletter, fail2ban, borg, permissions, outputs, sveltejs, spotify, deezer, music, sharing, book, french, web, english)
+- Added Related sections to 8 pages lacking outbound links
+- Bumped `updated` dates on all touched pages
+- Result: 0 broken links, 0 orphans, 0 missing from index, all pages have ≥2 inbound/outbound links, page count matches (37)
+- 5 pages >200 lines remain (comprehensive docs: docs/erebos/monitoring.md 671, docs/erebos/index.md 439, docs/erebos/services.md 355, docs/pontos/quickconf.md 377, ideas/drive-health-monthly-newsletter.md 225)

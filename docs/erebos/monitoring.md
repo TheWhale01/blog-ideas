@@ -669,3 +669,7 @@ Because Erebos is a server, it also relies on:
 - **Traefik's** own `metrics.prometheus` endpoint (exposed on `127.0.0.1:8200`).
 
 These are all part of the overall monitoring and observability picture.
+
+## Related
+
+- [[queries/drive-health]] — SMART-based drive health monthly newsletter (tripwire + cron digest)

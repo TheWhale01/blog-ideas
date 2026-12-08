@@ -59,11 +59,15 @@ Jellyfin media server (via `pkgs-unstable.jellyfin`).
 
 slskd is no longer a systemd service: it was converted to a **Podman container** on 2026-10-22 and now runs behind its own VPN tunnel. See `sys/containers/slskd.nix` in [[docs/erebos/containers]] (VPN tunnels + slskd sections, incl. decision history).
 
+Related idea: [[ideas/deezify]] — Spotify/Deezer Jam-like cross-platform music sharing (SvelteKit).
+
 ## Identity & Access
 
 ### `sys/services/authentik.nix`
 
 Authentik OIDC identity provider — the heart of the auth layer.
+
+Open tasks: [[todo/authentik-policy-revalidation]] — username/password policy revalidation at login.
 
 Containers:
 

@@ -128,6 +128,10 @@ Traefik (cloudflare dns challenge + authentik auth)
 
 The **Podman** containers are the "data" side of the services: each container's files live on disk (`/data` LVM volume on prod, `/var/lib/...` bind mounts). The **NixOS modules** are the "control" side: they wire the containers into network, secrets, systemd, and Traefik.
 
+## Future expansion
+
+- **Remote Gaming Server** — Sunshine + Moonlight on Erebos (Intel Arc A380 iGPU, dummy HDMI); see [[ideas/remote-gaming-server]]
+
 ## Data flow
 
 1. You push to the `blog-ideas` GitHub repo.
