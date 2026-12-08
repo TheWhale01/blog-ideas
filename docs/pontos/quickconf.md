@@ -4,7 +4,7 @@ created: 2026-11-26
 updated: 2026-11-26
 type: entity
 tags: [documentation, homelab, networking, infrastructure, nixos]
-sources: [raw/articles/quickconf-github.md, raw/articles/quickshell-notification-client.md]
+sources: [raw/articles/quickconf-github.md]
 confidence: high
 ---
 
@@ -145,6 +145,11 @@ confidence: high
   - 🔄 Reboot (`systemctl reboot`)
   - ⏻ Shutdown (`systemctl poweroff`)
 - **Config:** `commands` (overridable per-action)
+
+#### Notifications (`src/components/Notifications.qml`)
+- **Backend:** `Quickshell.Services.Notifications` module — owns `org.freedesktop.Notifications` on the session bus
+- **Features:** Bottom-right popup stack anchored above the bar; `Repeater` binds to `NotificationServer.trackedNotifications()`; new-arrival animation on `notification` signal; per-card dismissal via `dismiss()`/`expire()`; action buttons from `notification.actions`; inline reply field when `hasInlineReply`; urgency-styled accent stripes (low/normal/critical); DND toggle via `Global.qml` property + bell widget beside Caffeine; max visible stack capped at 5
+- **Config:** `maxVisible` (default 5), `animationDuration` (default 200ms), `dndEnabled` (bound to `Global.dndEnabled`)
 
 ---
 
@@ -342,7 +347,7 @@ hyprctl activewindow
 
 | Task | Description | Priority | Related |
 |------|-------------|----------|---------|
-| **Notification Daemon** | Implement `Quickshell.Services.Notifications` client; register as `org.freedesktop.Notifications` owner; bottom-right popup stack with inline replies, actions, DND toggle | High | [[ideas/quickshell-notification-client]] |
+| ~~**Notification Daemon**~~ | ✅ **IMPLEMENTED** — `Quickshell.Services.Notifications` client; registers as `org.freedesktop.Notifications` owner; bottom-right popup stack with inline replies, actions, DND toggle | ~~High~~ Done | — |
 | **Weather Widget** | Open-Meteo integration with Catppuccin-styled forecast cards | Medium | — |
 | **Media Player (MPRIS)** | Now Playing widget with play/pause/next/prev, album art, player selector | Medium | — |
 | **Screen Recorder Indicator** | Visual recording state via `wf-recorder` / `obs` D-Bus | Low | — |
@@ -354,9 +359,8 @@ hyprctl activewindow
 
 ## Related Pages
 
-- [[ideas/quickshell-notification-client]] — Unimplemented idea for notification daemon inside quickconf
-- [[ideas/chezmoi-pontos]] — Dotfiles management for pontos (notification daemon config would live here)
 - [[docs/erebos/services/hermes-dashboard]] — Similar Quickshell-based dashboard on Erebos (reference)
+- [[ideas/chezmoi-pontos]] — Dotfiles management for pontos (notification daemon config would live here)
 - [[todo/pontos-wifi-drop]] — Wi-Fi stability issue on pontos (Network widget UX relevance)
 
 ---

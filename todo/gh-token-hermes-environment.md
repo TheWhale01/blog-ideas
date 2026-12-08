@@ -43,8 +43,9 @@ The quickconf PR branch `feat/comprehensive-readme` is already pushed. The PR ne
 Currently blocked on `gh` CLI authentication.
 
 ## Related Pages
+
 - [[docs/pontos/quickconf]] — The quickconf project this PR is for
-- [[ideas/quickshell-notification-client]] — Related quickconf roadmap item
+- [[docs/erebos/services/hermes-dashboard]] — Hermes dashboard service (also uses GH_TOKEN for PR creation)
 
 ## Acceptance Test
 ```bash

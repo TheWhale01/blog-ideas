@@ -66,6 +66,7 @@ See: [home-manager](https://github.com/nix-community/home-manager) / [official d
 
 ## Related
 
+- [[docs/pontos/quickconf]] — quickconf entity documentation (components, config, deployment)
 - [[docs/erebos/secrets]] — household age-key habits to reuse
 - [[index]] — the vault itself: same "wipe-proof via git" philosophy
 

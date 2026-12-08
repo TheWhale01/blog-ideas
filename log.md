@@ -111,3 +111,15 @@
 - Bumped `updated` dates on all touched pages
 - Result: 0 broken links, 0 orphans, 0 missing from index, all pages have ≥2 inbound/outbound links, page count matches (37)
 - 5 pages >200 lines remain (comprehensive docs: docs/erebos/monitoring.md 671, docs/erebos/index.md 439, docs/erebos/services.md 355, docs/pontos/quickconf.md 377, ideas/drive-health-monthly-newsletter.md 225)
+
+## [2026-11-26] update | quickshell notification client implemented — idea moved to docs
+- Owner implemented the notification daemon inside quickconf using `Quickshell.Services.Notifications`
+- Deleted `ideas/quickshell-notification-client.md` (per lifecycle: implemented ideas move to docs/, idea file deleted)
+- Updated `docs/pontos/quickconf.md`:
+  - Added Notifications component to Component Reference (src/components/Notifications.qml)
+  - Marked Notification Daemon as ✅ IMPLEMENTED in Roadmap
+  - Removed Related Pages references to deleted idea page
+  - Updated sources frontmatter (removed raw/articles/quickshell-notification-client.md)
+- Updated `index.md`: removed idea from Ideas section; total pages 37 → 36
+- Updated `todo/gh-token-hermes-environment.md`: removed reference to deleted idea page
+- Bumped `updated` dates on touched pages

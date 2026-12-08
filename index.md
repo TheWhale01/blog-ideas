@@ -10,7 +10,7 @@ tags: [meta, index]
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-|> Last updated: 2026-11-26 | Total pages: 37
+|> Last updated: 2026-11-26 | Total pages: 36
 |> Count = content .md pages (incl. nested hub indexes); root `index.md`/`log.md`/`AGENTS.md` and
 > `.yml` attachments excluded. Re-verify with a filesystem walk when in doubt — this number has
 > drifted twice (audited 2026-11-10).
@@ -25,7 +25,6 @@ tags: [meta, index]
 - [[ideas/translaitor]] – AI-powered book translator using Gemini API or local LLM (TranslateGemma)
 - [[ideas/intrusion-detection]] – See attempts + know if they succeeded: journal→Loki pipeline (currently dark!), ruler alerts, authentik ground truth, auditd, NixOS drift trio, tamper-resistant evidence
 - [[ideas/chezmoi-pontos]] – Declarative dotfiles for the pontos laptop (Fedora) with chezmoi + age, wipe-and-recover story
-- [[ideas/quickshell-notification-client]] – Catppuccin notification daemon as a quickconf module, built on quickshell's Quickshell.Services.Notifications
 - [[ideas/cve-now-mcp]] – Give Odin structured CVE lookups via cve.now's free hosted MCP server (no auth; `get_vulnerability`/`list_feed`/`check_stack` incl. flake.lock) feeding [[todo/scheduled-security-audit]]
 - [[ideas/drive-health-monthly-newsletter]] – Unblocked: prod is bare metal (6 ATA disks, Ryzen 5 5600) → smartctl_exporter + smartd locally → Prometheus/Grafana live view + Hermes monthly cron digest via Resend
 
