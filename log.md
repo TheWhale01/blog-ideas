@@ -138,3 +138,20 @@
 - Issue no longer needs tracking; deleted `todo/pontos-wifi-drop.md`
 - Removed entry from `todo/index.md` and `index.md`
 - Total pages: 37 → 36
+
+## [2026-12-08] update | slskd port forwarding fixes applied
+- Updated `sys/containers/slskd.nix`:
+  - Changed slskd image to `docker.io/slskd/slskd:canary` (fixes timeout issues per #1631)
+  - Changed gluetun image to `docker.io/qmcgaw/gluetun:latest` (fully qualified registry)
+  - Added `WIREGUARD_MTU=1420` to gluetun environment (fixes MTU mismatch: host wt0=1280 vs gluetun default 1420)
+  - Added `docker.io` to `virtualisation.oci-containers.registries` (resolves short-name pull errors)
+- Updated `todo/slskd-port-forwarding-issue.md`: reflected applied fixes in Potential Fixes table
+- Next: rebuild Erebos (`nixos-rebuild switch`) and verify own-user search works
+
+## [2026-12-08] create | ideas/opennutrition — Self-hosted nutrition tracker (sister app of openGym)
+- Researched openNutrition (DuarteSantos8/openNutrition): Next.js + PostgreSQL, 13.6k foods, barcode scanner, AI meal photos via Ollama, invite-only auth
+- Sister app of openGym (already deployed on Erebos); read-only link via pairing code
+- Deployment: Docker Compose (PostgreSQL 17, Next.js on 3000, optional Ollama), prebuilt images on ghcr.io
+- Created idea page `ideas/opennutrition.md` with NixOS module sketch, Terraform/Authentik, secrets, deployment steps
+- Added to index.md Ideas section; total pages 36 → 37
+- Next: implement NixOS module `sys/containers/opennutrition.nix`, Terraform for Authentik, age secrets

@@ -30,9 +30,11 @@ When you browse your own user, slskd tries to connect to **YOUR public IP:port**
 **Uploads/downloads initiated by others can still work** (via relay or them connecting to you), but browsing YOUR OWN user fails because it requires a direct inbound connection to your public endpoint.
 
 ## Current Setup (Erebos)
-- **Container:** `slskd/slskd:latest` (Podman)
-- **VPN:** `gluetun-slskd` (ProtonVPN, Netherlands, `PORT_FORWARD_ONLY=on`)
+- **Container:** `docker.io/slskd/slskd:canary` (Podman)
+- **VPN:** `docker.io/qmcgaw/gluetun:latest` (ProtonVPN, Netherlands, `PORT_FORWARD_ONLY=on`)
+- **WireGuard MTU:** `1420` (via `WIREGUARD_MTU` env var in gluetun)
 - **Port forwarding:** Native gluetun integration via `SLSKD_VPN_PORT_FORWARDING=true` + `SLSKD_VPN_GLUETUN_URL=http://127.0.0.1:8000`
+- **Registries:** `docker.io` configured in `virtualisation.oci-containers.registries`
 - **Traefik:** `slskd.thewhale.fr` → port 5030 (Authentik forwardAuth)
 - **No Auth:** `SLSKD_NO_AUTH=true` (edge auth via Authentik)
 
@@ -65,13 +67,13 @@ When you browse your own user, slskd tries to connect to **YOUR public IP:port**
    - Check logs for connection attempts
 
 ## Potential Fixes
-| Issue | Fix |
-|-------|-----|
-| ProtonVPN not forwarding port | Check ProtonVPN account has port forwarding enabled; try different gateway |
-| gluetun not syncing port to slskd | Verify `SLSKD_VPN_GLUETUN_URL` reachable; check gluetun logs for errors |
-| Port mismatch (slskd advertises wrong port) | Ensure `SLSKD_SLSK_LISTEN_PORT` matches forwarded port; or let gluetun auto-set |
-| MTU/jumbo frames causing drops | If using MTU 9000, reduce to 1500 (see issue #1870) |
-| Outdated slskd version | Try `slskd/slskd:canary` (issue #1631 fixed in canary) |
+| Issue | Fix | Status |
+|-------|-----|--------|
+| ProtonVPN not forwarding port | Check ProtonVPN account has port forwarding enabled; try different gateway | Pending |
+| gluetun not syncing port to slskd | Verify `SLSKD_VPN_GLUETUN_URL` reachable; check gluetun logs for errors | Pending |
+| Port mismatch (slskd advertises wrong port) | Ensure `SLSKD_SLSK_LISTEN_PORT` matches forwarded port; or let gluetun auto-set | Pending |
+| MTU/jumbo frames causing drops | Set `WIREGUARD_MTU=1420` in gluetun (host MTU 1280 → gluetun default 1420 mismatch) | **Applied** |
+| Outdated slskd version | Use `docker.io/slskd/slskd:canary` (issue #1631 fixed in canary) | **Applied** |
 
 ## Related Upstream Issues
 - **#365** — Exact same error; root cause: port forwarding not working
