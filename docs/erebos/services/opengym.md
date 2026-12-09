@@ -153,3 +153,4 @@ sudo systemctl restart podman-opengym-api.service podman-opengym-web.service
 - [[docs/erebos/containers]] — global Podman settings and other containers
 - [[docs/erebos/services]] — systemd services and Traefik wiring
 - [[docs/erebos/architecture]] — backup posture; `/var/lib/opengym` is outside `/data`, in the loss-if-root-dies set
+- [[ideas/opennutrition]] — Sister app; nutrition tracker that links read-only to openGym
